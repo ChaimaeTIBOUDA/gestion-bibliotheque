@@ -5,7 +5,7 @@ Merci de contribuer à ce projet ! Voici les règles à suivre.
 2. Créez une branche à partir de `main` : `feature/nom-court`,
 `fix/nom-court` ou `docs/nom-court`.
 3. Faites des commits atomiques, avec des messages au format
-`type: résumé` (`feat`, `fix`, `docs`, `chore`).
+`type: résumé` (`feat`, `fix`, `docs`, `chore`, `test`).
 4. Poussez votre branche et ouvrez une *pull request* vers `main`.
 5. Attendez la revue d'au moins une personne. Corrigez ses remarques
 par de nouveaux commits.
@@ -16,6 +16,10 @@ par de nouveaux commits.
 - Ne committez jamais de mot de passe, de clé ou de fichier `.env`.
 - Le programme doit s'exécuter avant toute demande de revue :
 `python -m bibliotheque.main`.
+- Tous les tests doivent passer avant toute demande de revue : `pytest`.
+- Toute nouvelle fonctionnalité ou correction de bug s'accompagne d'un test.
+- La couverture ne doit pas descendre sous 80 % :
+`pytest --cov=bibliotheque --cov-fail-under=80`.
 ## Signaler un problème
 Ouvrez une issue en décrivant le comportement attendu, le comportement
 observé et les étapes pour le reproduire.

@@ -6,9 +6,11 @@ class Bibliotheque:
         self._livres.append(livre)
     def rechercher_par_isbn(self, isbn):
         for livre in self._livres:
-          if livre.isbn == isbn:
+           if livre.isbn == isbn:
               return livre
-          return None
+        return None
+    def nombre_empruntes(self):
+        return len(self._livres) - self.nombre_disponibles()
     def rechercher_par_auteur(self, auteur):
         return [
             l for l in self._livres 
